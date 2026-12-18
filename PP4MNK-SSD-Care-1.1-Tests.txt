@@ -1,0 +1,12 @@
+PP4MNK SSD Care 1.1 — validation / validación
+2026-12-18
+15 tests passed (mocked disk operations, no actual TRIM/SMART).
+- Original scheduling, eligibility, state storage and SMART bitmask tests.
+- 1.0 state migration, stages, elapsed time, success summary and TRIM amount.
+- SMART warning after successful TRIM: interval reset only by TRIM success.
+- Missing SMART dependency is reported as warning.
+- Early close of simulated progress display does not fail maintenance.
+Python syntax, --help, shell syntax, PET MD5 trailer, layout, executable mode
+and metadata checked.
+Not tested: real YAD display, Puppy Package Manager upgrade, physical SSD,
+PUPMODE 13 reboot or the two target distributions. Test on a backup first.
